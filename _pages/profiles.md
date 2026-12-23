@@ -56,6 +56,24 @@ profiles:
       <p>Martigny, Switzerland</p>
 
   - align: right
+    image: jeanne-pic.png
+    content: about_jeanne.md
+    image_circular: false # crops the image to make it circular
+    more_info: >
+      <p>Office 306</p>
+      <p>Rue Marconi 19</p>
+      <p>Martigny, Switzerland</p>
+
+  - align: left
+    image: jake-pic.jpg
+    content: about_jake.md
+    image_circular: false # crops the image to make it circular
+    more_info: >
+      <p>Office 306</p>
+      <p>Rue Marconi 19</p>
+      <p>Martigny, Switzerland</p>
+
+  - align: right
     image: bjoern-pic.png
     content: about_bjoern.md
     image_circular: false # crops the image to make it circular
