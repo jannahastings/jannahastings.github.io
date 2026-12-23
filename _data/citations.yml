@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-12-14'
+  last_updated: '2026-12-23'
 papers:
   cz-hhPUAAAAJ:-7ulzOJl1JYC:
-    citations: 2
+    citations: 3
     title: 'Making Machine Learning Clinically Useful in Thrombosis and Hemostasis: A Roadmap for Diagnostic Translation'
     year: '2026'
   cz-hhPUAAAAJ:-95Q15plzcUC:
@@ -50,7 +50,7 @@ papers:
     title: Ontological dependence, dispositions and institutional reality in chemistry
     year: '2010'
   cz-hhPUAAAAJ:35N4QoGY0k4C:
-    citations: 51
+    citations: 52
     title: Interdisciplinary perspectives on the development, integration, and application of cognitive ontologies
     year: '2014'
   cz-hhPUAAAAJ:35r97b3x0nAC:
@@ -70,7 +70,7 @@ papers:
     title: Decoding the interactions and functions of non-coding RNA with artificial intelligence
     year: '2025'
   cz-hhPUAAAAJ:4DMP91E08xMC:
-    citations: 58
+    citations: 59
     title: Toxicology ontology perspectives
     year: '2012'
   cz-hhPUAAAAJ:4MWp96NkSFoC:
@@ -86,7 +86,7 @@ papers:
     title: Preface-JOWO
     year: '2023'
   cz-hhPUAAAAJ:4fGpz3EwCPoC:
-    citations: 79
+    citations: 80
     title: An ontology of mechanisms of action in behaviour change interventions
     year: '2024'
   cz-hhPUAAAAJ:4xDN1ZYqzskC:
@@ -106,7 +106,7 @@ papers:
     title: "Applied ontology for phenomenological psychopathology? A cautionary tale\u2013Authors' reply"
     year: '2022'
   cz-hhPUAAAAJ:6ZxmRoH8BuwC:
-    citations: 26
+    citations: 27
     title: Predicting outcomes of smoking cessation interventions in novel scenarios using ontology-informed, interpretable machine learning
     year: '2025'
   cz-hhPUAAAAJ:6bLC7aUMtPcC:
@@ -118,7 +118,7 @@ papers:
     title: Evaluating the Emotion Ontology through use in the self-reporting of emotional responses at an academic conference
     year: '2014'
   cz-hhPUAAAAJ:7Hz3ACDFbsoC:
-    citations: 6
+    citations: 8
     title: Deep learning aging marker from retinal images unveils sex-specific clinical and genetic signatures
     year: '2026'
   cz-hhPUAAAAJ:7PzlFSSx8tAC:
@@ -126,7 +126,7 @@ papers:
     title: Waves and fields in bio-ontologies.
     year: '2012'
   cz-hhPUAAAAJ:86PQX7AUzd4C:
-    citations: 58
+    citations: 59
     title: Ontology development is consensus creation, not (merely) representation
     year: '2022'
   cz-hhPUAAAAJ:8d8msizDQcsC:
@@ -146,11 +146,11 @@ papers:
     title: 'Collective bio-molecular processes: The hidden ontology of systems biology'
     year: '2012'
   cz-hhPUAAAAJ:9c2xU6iGI7YC:
-    citations: 19
+    citations: 20
     title: 'Chebifier: Automating semantic classification in ChEBI to accelerate data-driven discovery'
     year: '2024'
   cz-hhPUAAAAJ:9pM33mqn1YgC:
-    citations: 332
+    citations: 342
     title: 'The behaviour change technique ontology: transforming the behaviour change technique taxonomy v1'
     year: '2024'
   cz-hhPUAAAAJ:9vf0nzSNQJEC:
@@ -166,7 +166,7 @@ papers:
     title: Structure-based metabolite function prediction using graph neural networks
     year: '2025'
   cz-hhPUAAAAJ:AXPGKjj_ei8C:
-    citations: 45
+    citations: 44
     title: Creating ontological definitions for use in science
     year: '2019'
   cz-hhPUAAAAJ:Ak0FvsSvgGUC:
@@ -178,7 +178,7 @@ papers:
     title: Application of a general large language model-based classification system to retrieve information about oncological trials
     year: '2026'
   cz-hhPUAAAAJ:BJbdYPG6LGMC:
-    citations: 71
+    citations: 72
     title: 'Finding consensus on trust in AI in health care: recommendations from a panel of international experts'
     year: '2025'
   cz-hhPUAAAAJ:Bg7qf7VwUHIC:
@@ -198,7 +198,7 @@ papers:
     title: 'Automated and explainable ontology extension based on deep learning: A case study in the chemical domain'
     year: '2021'
   cz-hhPUAAAAJ:BzfGm06jWhQC:
-    citations: 2
+    citations: 3
     title: Consensus Finding Among LLMs to Retrieve Information About Oncological Trials
     year: '2025'
   cz-hhPUAAAAJ:CB2v5VPnA5kC:
@@ -210,11 +210,11 @@ papers:
     title: 'libChEBI: an API for accessing the ChEBI database'
     year: '2016'
   cz-hhPUAAAAJ:CaZNVDsoPx4C:
-    citations: 4
+    citations: 5
     title: A Bayesian Network Meta-analysis of Systemic Treatments for Metastatic Castration-Resistant Prostate Cancer in First-and Subsequent Lines
     year: '2025'
   cz-hhPUAAAAJ:D03iK_w7-QYC:
-    citations: 1458
+    citations: 1462
     title: 'ChEBI in 2016: Improved services and an expanding collection of metabolites'
     year: '2016'
   cz-hhPUAAAAJ:DBa1UEJaJKAC:
@@ -222,7 +222,7 @@ papers:
     title: Introduction and evaluation of the Open Energy Ontology (OEO)
     year: '2020'
   cz-hhPUAAAAJ:DUooU5lO8OsC:
-    citations: 192
+    citations: 198
     title: 'Experience of health care professionals using digital tools in the hospital: qualitative systematic review'
     year: '2023'
   cz-hhPUAAAAJ:D_sINldO8mEC:
@@ -230,7 +230,7 @@ papers:
     title: 'Advancing methods to develop behaviour change interventions: a review of relevant ontologies'
     year: '2017'
   cz-hhPUAAAAJ:Dip1O2bNi0gC:
-    citations: 25
+    citations: 27
     title: Toward an ontology of tobacco, nicotine and vaping products
     year: '2023'
   cz-hhPUAAAAJ:EYYDruWGBe4C:
@@ -246,7 +246,7 @@ papers:
     title: 'Introducing the Open Energy Ontology: Enhancing data interpretation and interfacing in energy systems analysis'
     year: '2021'
   cz-hhPUAAAAJ:F1b5ZUV5XREC:
-    citations: 226
+    citations: 233
     title: Implementing large language models in healthcare while balancing control, collaboration, costs and security
     year: '2025'
   cz-hhPUAAAAJ:F2UWTTQJPOcC:
@@ -350,7 +350,7 @@ papers:
     title: Nuclear and cytoplasmic huntingtin inclusions exhibit distinct biochemical composition, interactome and ultrastructural properties
     year: '2021'
   cz-hhPUAAAAJ:L8Ckcad2t8MC:
-    citations: 100
+    citations: 102
     title: 'Representing mental functioning: Ontologies for mental health and disease'
     year: '2012'
   cz-hhPUAAAAJ:LI9QrySNdTsC:
@@ -414,7 +414,7 @@ papers:
     title: Towards an Ontology of Mental Functioning (ICBO Workshop), Proceeedings of the Third International Conference on Biomedical Ontology
     year: '2012'
   cz-hhPUAAAAJ:O0nohqN1r9EC:
-    citations: 0
+    citations: 1
     title: 'Artificial intelligence in implementation science and practice: a living scoping review'
     year: '2026'
   cz-hhPUAAAAJ:ODE9OILHJdcC:
@@ -430,7 +430,7 @@ papers:
     title: 'Box embeddings for extending ontologies: a data-driven and interpretable approach'
     year: '2025'
   cz-hhPUAAAAJ:PaBasH6fAo0C:
-    citations: 13
+    citations: 14
     title: 'Comparative evaluation of a medical large language model in answering real-world radiation oncology questions: multicenter observational study'
     year: '2025'
   cz-hhPUAAAAJ:QD3KBmkZPeQC:
@@ -462,7 +462,7 @@ papers:
     title: A Comparative Performance Analysis of Regular Expressions and an LLM-Based Approach to Extract the BI-RADS Score from Radiological Reports
     year: '2025'
   cz-hhPUAAAAJ:SdhP9T11ey4C:
-    citations: 157
+    citations: 159
     title: 'Delivering Behaviour Change Interventions: Development of a Mode of Delivery Ontology'
     year: '2021'
   cz-hhPUAAAAJ:Se3iqnhoufwC:
@@ -474,7 +474,7 @@ papers:
     title: Pipeline for automated structure-based classification in the ChEBI ontology
     year: '2014'
   cz-hhPUAAAAJ:SjuI4pbJlxcC:
-    citations: 7
+    citations: 8
     title: 'AI Methods for Implementation Science (AIM-IS): developing a framework, toolkit, and reporting standard for the responsible use of AI in implementation practice and research'
     year: '2026'
   cz-hhPUAAAAJ:TFP_iSt0sucC:
@@ -482,7 +482,7 @@ papers:
     title: Expanding natural product chemistry resources at the EBI
     year: '2013'
   cz-hhPUAAAAJ:TQgYirikUcIC:
-    citations: 798
+    citations: 800
     title: "MetaboLights\u2014an open-access general-purpose repository for metabolomics studies and associated meta-data"
     year: '2013'
   cz-hhPUAAAAJ:Tiz5es2fbqcC:
@@ -494,7 +494,7 @@ papers:
     title: Towards automatic classification within the ChEBI ontology
     year: '2009'
   cz-hhPUAAAAJ:U4n9YNQMCAIC:
-    citations: 1
+    citations: 2
     title: 'Enhancing interpretability of ocular disease diagnosis: a zero-shot study of multimodal large language models'
     year: '2025'
   cz-hhPUAAAAJ:ULOm3_A8WrAC:
@@ -522,7 +522,7 @@ papers:
     title: More phenomenology in psychiatry? Applied ontology as a method towards integration
     year: '2022'
   cz-hhPUAAAAJ:W7OEmFMy1HYC:
-    citations: 155
+    citations: 156
     title: 'The chemical information ontology: provenance and disambiguation for chemical data on the biological semantic web'
     year: '2011'
   cz-hhPUAAAAJ:WF5omc3nYNoC:
@@ -530,7 +530,7 @@ papers:
     title: Semantic access to chemistry data with the ChEBI ontology and web services.
     year: '2009'
   cz-hhPUAAAAJ:WJVC3Jt7v1AC:
-    citations: 91
+    citations: 92
     title: Preventing harm from non-conscious bias in medical generative AI
     year: '2024'
   cz-hhPUAAAAJ:WbkHhVStYXYC:
@@ -578,7 +578,7 @@ papers:
     title: Specifying intervention delivery and content
     year: '2021'
   cz-hhPUAAAAJ:ZHo1McVdvXMC:
-    citations: 125
+    citations: 127
     title: 'eNanoMapper: harnessing ontologies to enable data integration for nanomaterial risk assessment'
     year: '2015'
   cz-hhPUAAAAJ:ZeXyd9-uunAC:
@@ -590,7 +590,7 @@ papers:
     title: Three hybrid classifiers for the detection of emotions in suicide notes
     year: '2012'
   cz-hhPUAAAAJ:_5tno0g5mFcC:
-    citations: 70
+    citations: 71
     title: Exploring capabilities of large language models such as ChatGPT in radiation oncology
     year: '2024'
   cz-hhPUAAAAJ:_B80troHkn4C:
@@ -614,7 +614,7 @@ papers:
     title: "Toward an ontology of identity\u2010related constructs in addiction, with examples from nicotine and tobacco research"
     year: '2023'
   cz-hhPUAAAAJ:_kc_bZDykSQC:
-    citations: 81
+    citations: 82
     title: Structure-based classification and ontology in chemistry
     year: '2012'
   cz-hhPUAAAAJ:a0OBvERweLwC:
@@ -658,7 +658,7 @@ papers:
     title: AI for scientific discovery
     year: '2023'
   cz-hhPUAAAAJ:cFHS6HbyZ2cC:
-    citations: 173
+    citations: 175
     title: The eNanoMapper database for nanomaterial safety information
     year: '2015'
   cz-hhPUAAAAJ:cWzG1nlazyYC:
@@ -666,19 +666,19 @@ papers:
     title: 'Cross-care: assessing the healthcare implications of pre-training data on language model bias'
     year: '2024'
   cz-hhPUAAAAJ:d1gkVwhDpl0C:
-    citations: 69
+    citations: 70
     title: 'ChEBI: an open bioinformatics and cheminformatics resource'
     year: '2009'
   cz-hhPUAAAAJ:dBIO0h50nwkC:
-    citations: 32
+    citations: 33
     title: 'Trace amine-associated receptor 1 (TAAR1) agonism for psychosis: a living systematic review and meta-analysis of human and non-human data'
     year: '2024'
   cz-hhPUAAAAJ:dTyEYWd-f8wC:
-    citations: 66
+    citations: 67
     title: 'The Human Behaviour-Change Project: An artificial intelligence system to answer questions about changing behaviour'
     year: '2020'
   cz-hhPUAAAAJ:dfsIfKJdRG4C:
-    citations: 164
+    citations: 165
     title: 'PubChemRDF: towards the semantic annotation of PubChem compound and substance databases'
     year: '2015'
   cz-hhPUAAAAJ:dhFuZR0502QC:
@@ -706,7 +706,7 @@ papers:
     title: A scoping review of ontologies related to human behaviour change
     year: '2019'
   cz-hhPUAAAAJ:eq2jaN3J8jMC:
-    citations: 208
+    citations: 212
     title: 'Representation of behaviour change interventions and their evaluation: Development of the Upper Level of the Behaviour Change Intervention Ontology'
     year: '2021'
   cz-hhPUAAAAJ:f2IySw72cVMC:
@@ -734,7 +734,7 @@ papers:
     title: Requirements for semantic biobanks
     year: '2012'
   cz-hhPUAAAAJ:hCrLmN-GePgC:
-    citations: 20
+    citations: 21
     title: 'When one Logic is Not Enough: Integrating First-order Annotations in OWL Ontologies'
     year: '2022'
   cz-hhPUAAAAJ:hFOr9nPyWt4C:
@@ -766,7 +766,7 @@ papers:
     title: Processes and properties
     year: '2011'
   cz-hhPUAAAAJ:j3f4tGmQtD8C:
-    citations: 234
+    citations: 237
     title: 'UniChem: a unified chemical structure cross-referencing and identifier tracking system'
     year: '2013'
   cz-hhPUAAAAJ:j7_hQOaDUrUC:
@@ -810,7 +810,7 @@ papers:
     title: 'Ontologies for the Behavioural and Social Sciences: Opportunities and Challenges'
     year: '2022'
   cz-hhPUAAAAJ:l7t_Zn2s7bgC:
-    citations: 49
+    citations: 50
     title: Perspectives from the NanoSafety Modelling Cluster on the validation criteria for (Q) SAR models used in nanotechnology
     year: '2018'
   cz-hhPUAAAAJ:ldfaerwXgEUC:
@@ -841,8 +841,12 @@ papers:
     citations: 16
     title: 'The Human Behaviour-Change Project Phase 2: Advancing behavioural and social sciences through ontology tools'
     year: '2024'
+  cz-hhPUAAAAJ:oi2SiIJ9l4AC:
+    citations: 0
+    title: HumanBehaviourChangeProject/ontologies v2026-03-23
+    year: '2025'
   cz-hhPUAAAAJ:owLR8QvbtFgC:
-    citations: 8
+    citations: 10
     title: 'The EU AI Act: implications and compliance guidance for healthcare facilities'
     year: '2026'
   cz-hhPUAAAAJ:p2g8aNsByqUC:
@@ -858,7 +862,7 @@ papers:
     title: "FOWL\u2013An OWL to FOL Translator"
     year: '2021'
   cz-hhPUAAAAJ:prdVHNxh-e8C:
-    citations: 27
+    citations: 30
     title: 'Performance evaluation of large language models in multilingual medical multiple-choice questions: mixed methods study'
     year: '2026'
   cz-hhPUAAAAJ:q-HalDI95KYC:
@@ -866,7 +870,7 @@ papers:
     title: 'The effect of heat exposure on mood disorders and psychosis: Protocol for a living systematic review of human and non-human studies'
     year: '2026'
   cz-hhPUAAAAJ:q3CdL3IzO_QC:
-    citations: 33
+    citations: 34
     title: 'Developing and using ontologies in behavioural science: addressing issues raised'
     year: '2023'
   cz-hhPUAAAAJ:q3oQSFYPqjQC:
@@ -894,11 +898,11 @@ papers:
     title: 'ChEBI: a chemistry ontology and database'
     year: '2010'
   cz-hhPUAAAAJ:sJsF-0ZLhtgC:
-    citations: 24
+    citations: 27
     title: 'Implementing a resource-light and low-code large language model system for information extraction from mammography reports: a pilot study'
     year: '2026'
   cz-hhPUAAAAJ:sNmaIFBj_lkC:
-    citations: 35
+    citations: 36
     title: 'Specifying how intervention content is communicated: development of a style of delivery ontology'
     year: '2023'
   cz-hhPUAAAAJ:sSrBHYA8nusC:
@@ -910,11 +914,11 @@ papers:
     title: A CDE-based data structure for radiotherapeutic decision-making in breast cancer
     year: '2025'
   cz-hhPUAAAAJ:tKAzc9rXhukC:
-    citations: 47
+    citations: 48
     title: 'Learning chemistry: exploring the suitability of machine learning for the task of structure-based chemical ontology classification'
     year: '2021'
   cz-hhPUAAAAJ:tYavs44e6CUC:
-    citations: 1932
+    citations: 1948
     title: 'ClassyFire: automated chemical classification with a comprehensive, computable taxonomy'
     year: '2016'
   cz-hhPUAAAAJ:tkaPQYYpVKoC:
@@ -926,7 +930,7 @@ papers:
     title: 'Chemical entities of biological interest: an update'
     year: '2010'
   cz-hhPUAAAAJ:u5HHmVD_uO8C:
-    citations: 1612
+    citations: 1618
     title: 'ChEBI: a database and ontology for chemical entities of biological interest'
     year: '2007'
   cz-hhPUAAAAJ:uDGL6kOW6j0C:
@@ -970,7 +974,7 @@ papers:
     title: 'Advancing Behavioural and Social Sciences through Ontologies: Protocol for the APRICOT Project'
     year: '2025'
   cz-hhPUAAAAJ:xtoqd-5pKcoC:
-    citations: 51
+    citations: 52
     title: 'Behaviour change techniques taxonomy v1: Feedback to inform the development of an ontology'
     year: '2023'
   cz-hhPUAAAAJ:yB1At4FlUx8C:
